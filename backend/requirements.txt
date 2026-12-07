@@ -1,0 +1,9 @@
+# Python 3.15-compatible dependency floors.
+# pip resolves the newest releases available for the active Python interpreter.
+fastapi>=0.162.3
+uvicorn[standard]>=0.54.0
+SQLAlchemy>=2.0.40
+psycopg[binary]>=3.2.6
+python-dotenv>=1.0.1
+itsdangerous>=2.2.0
+pydantic[email]>=2.14.3
