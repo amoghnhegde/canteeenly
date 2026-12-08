@@ -30,7 +30,7 @@ app = FastAPI(title="Canteenly API", version="1.0.0", lifespan=lifespan)
 app.add_middleware(
     SessionMiddleware,
     secret_key=SESSION_SECRET,
-    same_site="lax",
+    same_site="none",
     https_only=os.getenv("COOKIE_SECURE", "false").lower() == "true",
     session_cookie="canteenly_session",
     max_age=60 * 60 * 8,
